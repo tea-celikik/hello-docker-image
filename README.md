@@ -35,3 +35,5 @@ Hello Docker! 2026-05-27 20:33:00
 ```
 
 ---
+## Author
+- Tеа Celikiк 
